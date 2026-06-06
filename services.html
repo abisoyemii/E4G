@@ -1,0 +1,406 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Services | E4G Growth</title>
+    <meta name="description" content="Explore E4G's premium SEO and growth services, including technical SEO, local SEO, ecommerce SEO, content strategy, link building, and SEO audits.">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="style.css">
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    colors: {
+                        'neon-blue': '#00D4FF',
+                        'neon-purple': '#B24BF3',
+                        'neon-pink': '#FF2E97',
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-gray-950 text-gray-100 font-sans antialiased">
+    <nav class="fixed w-full top-0 z-50 bg-gray-950/80 backdrop-blur-xl border-b border-gray-800/50">
+        <div class="max-w-7xl mx-auto px-6 py-4">
+            <div class="flex items-center justify-between">
+                <div class="flex items-center space-x-8">
+                    <a href="index.html" class="flex items-center gap-3">
+                        <img src="images/e4g.png" alt="E4G Growth logo" class="w-10 h-10 object-contain">
+                        <span class="text-2xl font-bold bg-gradient-to-r from-neon-blue to-neon-purple bg-clip-text text-transparent">E4G</span>
+                    </a>
+                    <div class="hidden md:flex items-center space-x-8 text-sm font-medium">
+                        <a href="index.html" class="text-gray-300 hover:text-white transition-colors">Home</a>
+                        <a href="services.html" class="text-white">Services</a>
+                        <a href="case-studies.html" class="text-gray-300 hover:text-white transition-colors">Case Studies</a>
+                        <a href="pricing.html" class="text-gray-300 hover:text-white transition-colors">Pricing</a>
+                        <a href="tools.html" class="text-gray-300 hover:text-white transition-colors">Tools</a>
+                        <a href="blog.html" class="text-gray-300 hover:text-white transition-colors">Blog</a>
+                        <a href="contact.html" class="text-gray-300 hover:text-white transition-colors">Contact</a>
+                    </div>
+                </div>
+                <div class="flex items-center space-x-4">
+                    <a href="seo-audit.html" class="hidden md:inline-flex px-6 py-2.5 bg-gradient-to-r from-neon-blue to-neon-purple rounded-lg font-semibold hover:shadow-lg hover:shadow-neon-blue/50 transition-all">Get Free Audit</a>
+                    <button id="mobile-menu-btn" class="md:hidden text-gray-300">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+        <div id="mobile-menu" class="hidden md:hidden bg-gray-900/95 backdrop-blur-xl border-t border-gray-800">
+            <div class="px-6 py-4 space-y-3">
+                <a href="index.html" class="block text-gray-300 hover:text-white transition-colors">Home</a>
+                <a href="services.html" class="block text-white">Services</a>
+                <a href="case-studies.html" class="block text-gray-300 hover:text-white transition-colors">Case Studies</a>
+                <a href="pricing.html" class="block text-gray-300 hover:text-white transition-colors">Pricing</a>
+                <a href="tools.html" class="block text-gray-300 hover:text-white transition-colors">Tools</a>
+                <a href="blog.html" class="block text-gray-300 hover:text-white transition-colors">Blog</a>
+                <a href="contact.html" class="block text-gray-300 hover:text-white transition-colors">Contact</a>
+                <a href="seo-audit.html" class="block text-gray-300 hover:text-white transition-colors">Get Free Audit</a>
+            </div>
+        </div>
+    </nav>
+
+    <main class="pt-28">
+        <section class="relative overflow-hidden py-24">
+            <div class="absolute inset-0 bg-gradient-to-br from-neon-blue/10 via-transparent to-neon-purple/10"></div>
+            <div class="max-w-7xl mx-auto px-6 relative">
+                <div class="grid gap-12 lg:grid-cols-[0.95fr_0.65fr] items-center">
+                    <div class="space-y-6">
+                        <p class="text-sm uppercase tracking-[0.3em] text-gray-500">Services</p>
+                        <h1 class="text-4xl md:text-5xl font-bold tracking-tight">Premium SEO and growth services engineered to scale your business.</h1>
+                        <p class="text-lg text-gray-400 max-w-3xl">From technical audits to conversion-driven content, E4G delivers modern SEO services built for SaaS, ecommerce, and local brands.</p>
+                        <div class="flex flex-col sm:flex-row gap-4">
+                            <a href="seo-audit.html" class="btn-primary">Request an Audit</a>
+                            <a href="contact.html" class="btn-secondary">Talk to Growth Experts</a>
+                        </div>
+                    </div>
+                    <div class="glass-card rounded-3xl border border-gray-800/60 p-8 shadow-2xl">
+                        <div class="flex items-center justify-between mb-6">
+                            <div>
+                                <p class="text-sm uppercase tracking-[0.3em] text-gray-500">Service highlights</p>
+                                <h2 class="text-2xl font-bold mt-2">What we deliver</h2>
+                            </div>
+                            <span class="tag tag-blue">Trusted</span>
+                        </div>
+                        <ul class="space-y-4 text-gray-400">
+                            <li class="flex items-start gap-3"><span class="text-neon-blue">•</span> Technical SEO audits that fix indexing, speed, and architecture.</li>
+                            <li class="flex items-start gap-3"><span class="text-neon-purple">•</span> Local SEO systems for Nigerian and global visibility.</li>
+                            <li class="flex items-start gap-3"><span class="text-neon-pink">•</span> Ecommerce SEO for category and product performance.</li>
+                            <li class="flex items-start gap-3"><span class="text-neon-blue">•</span> Content and link strategies that boost authority.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="py-24 section-sm bg-gray-950/70 border-t border-gray-800/50">
+            <div class="max-w-7xl mx-auto px-6">
+                <div class="text-center mb-14">
+                    <h2 class="text-4xl md:text-5xl font-bold">Our service pillars</h2>
+                    <p class="text-gray-400 max-w-3xl mx-auto mt-4">A complete suite of growth-focused SEO services built for scale.</p>
+                </div>
+                <div class="grid gap-6 lg:grid-cols-3">
+                    <div class="glass-card rounded-3xl border border-gray-800/60 p-8 shadow-xl hover:-translate-y-2 transition-transform">
+                        <div class="mb-4">
+                            <h3 class="text-2xl font-bold mb-3">Technical SEO</h3>
+                            <p class="text-gray-400">Eliminate crawl issues, optimize site architecture, and improve Core Web Vitals for search performance.</p>
+                        </div>
+                        <div class="space-y-3 text-sm text-gray-400">
+                            <p><strong>Benefits:</strong> Faster speed, better indexing, higher visibility.</p>
+                            <p><strong>Process:</strong> Audit → Fix → Monitor.</p>
+                            <p><strong>Case:</strong> SaaS client improved organic sessions by 67%.</p>
+                        </div>
+                    </div>
+                    <div class="glass-card rounded-3xl border border-gray-800/60 p-8 shadow-xl hover:-translate-y-2 transition-transform">
+                        <div class="mb-4">
+                            <h3 class="text-2xl font-bold mb-3">Local SEO</h3>
+                            <p class="text-gray-400">Drive local search dominance in Nigeria and global markets with optimized listings, local content, and reputation systems.</p>
+                        </div>
+                        <div class="space-y-3 text-sm text-gray-400">
+                            <p><strong>Benefits:</strong> More local leads, better maps visibility, stronger trust.</p>
+                            <p><strong>Process:</strong> Local audit → Listings → Location pages.</p>
+                            <p><strong>Case:</strong> Local business doubled leads in 8 weeks.</p>
+                        </div>
+                    </div>
+                    <div class="glass-card rounded-3xl border border-gray-800/60 p-8 shadow-xl hover:-translate-y-2 transition-transform">
+                        <div class="mb-4">
+                            <h3 class="text-2xl font-bold mb-3">Ecommerce SEO</h3>
+                            <p class="text-gray-400">Optimize categories, product pages, and conversion paths to turn organic traffic into revenue.</p>
+                        </div>
+                        <div class="space-y-3 text-sm text-gray-400">
+                            <p><strong>Benefits:</strong> Better search visibility, higher AOV, more conversions.</p>
+                            <p><strong>Process:</strong> Keyword mapping → Content → Structured data.</p>
+                            <p><strong>Case:</strong> Ecommerce store saw +232% organic sales.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="py-24 section-sm bg-gradient-to-b from-transparent via-gray-900/20 to-transparent">
+            <div class="max-w-7xl mx-auto px-6">
+                <div class="text-center mb-14">
+                    <h2 class="text-4xl md:text-5xl font-bold">Deep services for sustainable growth</h2>
+                    <p class="text-gray-400 max-w-3xl mx-auto mt-4">Process-driven SEO services that align with revenue and acquisition goals.</p>
+                </div>
+                <div class="space-y-8">
+                    <div class="grid gap-8 lg:grid-cols-[0.8fr_1.2fr] items-center">
+                        <div class="p-8 bg-gray-900/60 backdrop-blur-xl border border-gray-800/60 rounded-3xl">
+                            <h3 class="text-2xl font-bold mb-4">SEO Content Strategy</h3>
+                            <p class="text-gray-400 mb-4">Create a content roadmap focused on top-funnel search intent, landing page optimization, and topical authority.</p>
+                            <ul class="space-y-3 text-sm text-gray-400">
+                                <li>Content clusters for audience segments</li>
+                                <li>Landing pages designed for conversion</li>
+                                <li>Editorial calendars that scale quickly</li>
+                            </ul>
+                        </div>
+                        <div class="bg-gray-800/60 p-8 rounded-3xl border border-gray-800/60 shadow-xl">
+                            <div class="text-sm uppercase tracking-[0.3em] text-gray-500">Example workflow</div>
+                            <div class="mt-6 space-y-4">
+                                <div class="rounded-3xl bg-gray-950/70 p-4 border border-gray-800/60">
+                                    <div class="font-semibold text-white">Step 1</div>
+                                    <p class="text-gray-400 text-sm">Keyword research for buyer intent and content gaps.</p>
+                                </div>
+                                <div class="rounded-3xl bg-gray-950/70 p-4 border border-gray-800/60">
+                                    <div class="font-semibold text-white">Step 2</div>
+                                    <p class="text-gray-400 text-sm">Structure topic clusters around search intent.</p>
+                                </div>
+                                <div class="rounded-3xl bg-gray-950/70 p-4 border border-gray-800/60">
+                                    <div class="font-semibold text-white">Step 3</div>
+                                    <p class="text-gray-400 text-sm">Publish optimized content and monitor performance.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="grid gap-8 lg:grid-cols-[1.2fr_0.8fr] items-center">
+                        <div class="bg-gray-800/60 p-8 rounded-3xl border border-gray-800/60 shadow-xl">
+                            <div class="text-sm uppercase tracking-[0.3em] text-gray-500">Impact</div>
+                            <h3 class="text-3xl font-bold mt-4 text-neon-blue">Link Building</h3>
+                            <p class="text-gray-400 mt-4">High-quality backlinks from relevant publishers and authoritative domains to increase trust and ranking power.</p>
+                            <div class="grid gap-3 mt-6 text-sm text-gray-400">
+                                <div class="flex items-center justify-between"><span>Quality backlinks</span><span class="text-white">82+</span></div>
+                                <div class="flex items-center justify-between"><span>Domain authority lift</span><span class="text-white">+18</span></div>
+                                <div class="flex items-center justify-between"><span>Referral traffic</span><span class="text-white">+29%</span></div>
+                            </div>
+                        </div>
+                        <div class="p-8 bg-gray-900/60 backdrop-blur-xl border border-gray-800/60 rounded-3xl">
+                            <h3 class="text-2xl font-bold mb-4">SEO Audits</h3>
+                            <p class="text-gray-400 mb-4">Technical audits uncover the exact fixes that translate into faster indexing, fewer errors, and stronger search performance.</p>
+                            <ul class="space-y-3 text-sm text-gray-400">
+                                <li>Technical crawl health</li>
+                                <li>Site speed and mobile readiness</li>
+                                <li>Structured data and metadata review</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="py-24 section-sm bg-gradient-to-b from-transparent via-gray-900/20 to-transparent">
+            <div class="max-w-7xl mx-auto px-6">
+                <div class="text-center mb-14 reveal">
+                    <p class="text-sm uppercase tracking-[0.3em] text-gray-500">Full-service growth stack</p>
+                    <h2 class="text-4xl md:text-5xl font-bold">Every service designed to scale your marketing engine.</h2>
+                    <p class="text-gray-400 max-w-3xl mx-auto mt-4">E4G combines technical SEO, content, local reach, ecommerce performance, and analytics into one cohesive growth program.</p>
+                </div>
+                <div class="grid gap-6 lg:grid-cols-3">
+                    <div class="glass-card rounded-3xl border border-gray-800/60 p-8 shadow-xl hover:-translate-y-2 transition-transform reveal">
+                        <div class="text-sm uppercase tracking-[0.3em] text-neon-blue mb-4">Audience Growth</div>
+                        <h3 class="text-2xl font-bold mb-4">Content Strategy & Creative</h3>
+                        <p class="text-gray-400 mb-6">Build magnetic content that converts search demand into leads and loyal customers.</p>
+                        <ul class="space-y-3 text-sm text-gray-400">
+                            <li>Competitive content analysis</li>
+                            <li>Sales-driven editorial calendars</li>
+                            <li>Conversion-focused landing pages</li>
+                        </ul>
+                    </div>
+                    <div class="glass-card rounded-3xl border border-gray-800/60 p-8 shadow-xl hover:-translate-y-2 transition-transform reveal">
+                        <div class="text-sm uppercase tracking-[0.3em] text-neon-purple mb-4">Growth Execution</div>
+                        <h3 class="text-2xl font-bold mb-4">Local & Reputation SEO</h3>
+                        <p class="text-gray-400 mb-6">Capture search intent for nearby buyers with optimized local listings, reviews, and geo-targeted content.</p>
+                        <ul class="space-y-3 text-sm text-gray-400">
+                            <li>Google Business Profile optimization</li>
+                            <li>Localized landing pages</li>
+                            <li>Review velocity and citation management</li>
+                        </ul>
+                    </div>
+                    <div class="glass-card rounded-3xl border border-gray-800/60 p-8 shadow-xl hover:-translate-y-2 transition-transform reveal">
+                        <div class="text-sm uppercase tracking-[0.3em] text-neon-pink mb-4">Revenue Focus</div>
+                        <h3 class="text-2xl font-bold mb-4">Ecommerce & Conversion SEO</h3>
+                        <p class="text-gray-400 mb-6">Optimize product and category funnels so organic traffic turns into repeat customers.</p>
+                        <ul class="space-y-3 text-sm text-gray-400">
+                            <li>Product page optimization</li>
+                            <li>Schema & rich snippets</li>
+                            <li>Search UX and conversion audits</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="py-24 section-sm bg-gray-950/70 border-t border-gray-800/50">
+            <div class="max-w-7xl mx-auto px-6">
+                <div class="grid gap-8 lg:grid-cols-2 items-start">
+                    <div class="rounded-3xl border border-gray-800/60 bg-gray-900/60 p-8 shadow-xl reveal-left">
+                        <span class="text-sm uppercase tracking-[0.3em] text-gray-500">Specialized programs</span>
+                        <h3 class="text-4xl font-bold mt-4 mb-6">Programs for startups, scale-ups, and enterprise growth.</h3>
+                        <p class="text-gray-400 mb-8">Our work is structured around the stage of your business: fast-growth demand capture for startups, revenue expansion for scale-ups, and enterprise-level resilience for large brands.</p>
+                        <div class="space-y-4 text-gray-400">
+                            <div class="rounded-3xl bg-gray-950/80 border border-gray-800/60 p-6">
+                                <div class="font-semibold text-white">Startup SEO Acceleration</div>
+                                <p class="text-sm mt-2">Launch a high-impact organic growth engine quickly with focused keyword targeting and launch-ready content.</p>
+                            </div>
+                            <div class="rounded-3xl bg-gray-950/80 border border-gray-800/60 p-6">
+                                <div class="font-semibold text-white">Revenue Expansion Track</div>
+                                <p class="text-sm mt-2">Scale SERP visibility, leads, and conversions across multiple channels with a unified SEO roadmap.</p>
+                            </div>
+                            <div class="rounded-3xl bg-gray-950/80 border border-gray-800/60 p-6">
+                                <div class="font-semibold text-white">Technical Resilience Plan</div>
+                                <p class="text-sm mt-2">Reduce organic risk with architecture improvements, migration support, and ongoing performance monitoring.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="rounded-3xl border border-gray-800/60 bg-gradient-to-br from-neon-blue/10 via-transparent to-neon-purple/10 p-8 shadow-2xl reveal-right">
+                        <span class="text-sm uppercase tracking-[0.3em] text-neon-blue">How it works</span>
+                        <h3 class="text-4xl font-bold mt-4 mb-6">Our process turns strategy into measurable growth.</h3>
+                        <div class="space-y-5">
+                            <div class="rounded-3xl bg-gray-950/70 border border-gray-800/60 p-5">
+                                <div class="font-semibold text-white">Discovery & gap analysis</div>
+                                <p class="text-gray-400 text-sm mt-2">We audit your current performance, tech health, competitors, and audience demand before writing the growth plan.</p>
+                            </div>
+                            <div class="rounded-3xl bg-gray-950/70 border border-gray-800/60 p-5">
+                                <div class="font-semibold text-white">Execution & growth campaigns</div>
+                                <p class="text-gray-400 text-sm mt-2">Our team delivers technical fixes, content, local SEO, link acquisition, and CRO improvements in coordinated waves.</p>
+                            </div>
+                            <div class="rounded-3xl bg-gray-950/70 border border-gray-800/60 p-5">
+                                <div class="font-semibold text-white">Measurement & optimization</div>
+                                <p class="text-gray-400 text-sm mt-2">We use data, dashboards, and testing to refine every campaign and unlock sustainable growth.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="py-24 section-sm bg-gradient-to-b from-transparent via-gray-900/20 to-transparent">
+            <div class="max-w-7xl mx-auto px-6">
+                <div class="grid gap-10 lg:grid-cols-[0.9fr_1.1fr] items-center">
+                    <div class="rounded-3xl bg-gray-950/80 border border-gray-800/60 p-10 shadow-xl reveal">
+                        <span class="text-sm uppercase tracking-[0.3em] text-neon-purple">Service detail</span>
+                        <h3 class="text-4xl font-bold mt-4 mb-6">Analytics, CRO, and paid media synergy</h3>
+                        <p class="text-gray-400 mb-6">We combine search insights with conversion analytics, campaign data, and paid media to maximize every dollar invested in growth.</p>
+                        <div class="grid gap-4 text-gray-400">
+                            <div class="rounded-3xl bg-gray-900/70 border border-gray-800/60 p-5">
+                                <div class="font-semibold text-white">Analytics & reporting</div>
+                                <p class="text-sm mt-2">Custom dashboards, performance reviews, and growth recommendations from real campaign data.</p>
+                            </div>
+                            <div class="rounded-3xl bg-gray-900/70 border border-gray-800/60 p-5">
+                                <div class="font-semibold text-white">Conversion optimization</div>
+                                <p class="text-sm mt-2">Landing page testing, funnel analysis, and copy optimization that turns organic visitors into customers.</p>
+                            </div>
+                            <div class="rounded-3xl bg-gray-900/70 border border-gray-800/60 p-5">
+                                <div class="font-semibold text-white">Paid media integration</div>
+                                <p class="text-sm mt-2">Align SEO and paid campaigns so search visibility and budget work together, not in silos.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="rounded-[3rem] overflow-hidden bg-gradient-to-br from-neon-blue/10 via-transparent to-neon-pink/10 p-1 reveal-right">
+                        <div class="h-full rounded-[2.5rem] bg-gray-950/90 border border-gray-800/70 p-10">
+                            <div class="flex items-center justify-between mb-8">
+                                <div>
+                                    <p class="text-sm uppercase tracking-[0.3em] text-gray-500">Features</p>
+                                    <h3 class="text-3xl font-bold mt-2">What’s included</h3>
+                                </div>
+                                <span class="tag tag-pink">All-in-one</span>
+                            </div>
+                            <ul class="space-y-5 text-gray-400">
+                                <li class="flex gap-3"><span class="text-neon-blue">●</span><span>Full technical SEO crawl audits with prioritized fixes.</span></li>
+                                <li class="flex gap-3"><span class="text-neon-purple">●</span><span>Content optimization, briefs, and editorial planning.</span></li>
+                                <li class="flex gap-3"><span class="text-neon-pink">●</span><span>Local search and maps ranking campaigns.</span></li>
+                                <li class="flex gap-3"><span class="text-neon-blue">●</span><span>Ecommerce SEO for category, product, and shopping discovery.</span></li>
+                                <li class="flex gap-3"><span class="text-neon-purple">●</span><span>Link acquisition, digital PR, and authority growth.</span></li>
+                                <li class="flex gap-3"><span class="text-neon-pink">●</span><span>Performance dashboards and conversion insights.</span></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="py-24 section-sm bg-gray-950/70 border-t border-gray-800/50">
+            <div class="max-w-7xl mx-auto px-6 text-center">
+                <h2 class="text-4xl md:text-5xl font-bold mb-4">Start with a growth-led SEO plan</h2>
+                <p class="text-gray-400 mx-auto max-w-3xl mb-10">Book a consultation and see how E4G can turn your site into a high-performing organic revenue engine.</p>
+                <a href="seo-audit.html" class="btn-primary">Request your audit</a>
+            </div>
+        </section>
+    </main>
+
+    <footer class="border-t border-gray-800/50 py-16">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="grid grid-cols-1 md:grid-cols-5 gap-12 mb-12">
+                <div class="md:col-span-2">
+                    <a href="index.html" class="flex items-center gap-3 text-2xl font-bold mb-4 inline-flex">
+                        <img src="images/e4g.png" alt="E4G Growth logo" class="w-10 h-10 object-contain">
+                        <span class="bg-gradient-to-r from-neon-blue to-neon-purple bg-clip-text text-transparent">E4G</span>
+                    </a>
+                    <p class="text-gray-400 mb-6">Engineered For Growth. Premium SEO services built for ambitious brands.</p>
+                    <div class="flex flex-col sm:flex-row sm:items-center sm:gap-4">
+                        <div class="flex space-x-4 mb-4 sm:mb-0">
+                            <a href="#" class="w-10 h-10 bg-gray-800/50 rounded-lg flex items-center justify-center hover:bg-gray-700 transition-colors">...</a>
+                            <a href="#" class="w-10 h-10 bg-gray-800/50 rounded-lg flex items-center justify-center hover:bg-gray-700 transition-colors">...</a>
+                        </div>
+                        <form class="flex gap-2 sm:max-w-md">
+                            <input type="email" placeholder="Subscribe for insights" class="input-field flex-1" aria-label="Newsletter email" />
+                            <button type="submit" class="btn-primary">Subscribe</button>
+                        </form>
+                    </div>
+                </div>
+                <div>
+                    <h4 class="font-semibold mb-4">Services</h4>
+                    <ul class="space-y-3 text-gray-400">
+                        <li><a href="services.html" class="hover:text-white transition-colors">Technical SEO</a></li>
+                        <li><a href="services.html" class="hover:text-white transition-colors">Local SEO</a></li>
+                        <li><a href="services.html" class="hover:text-white transition-colors">Content Strategy</a></li>
+                        <li><a href="services.html" class="hover:text-white transition-colors">Link Building</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-semibold mb-4">Company</h4>
+                    <ul class="space-y-3 text-gray-400">
+                        <li><a href="about.html" class="hover:text-white transition-colors">About Us</a></li>
+                        <li><a href="contact.html" class="hover:text-white transition-colors">Contact</a></li>
+                        <li><a href="pricing.html" class="hover:text-white transition-colors">Pricing</a></li>
+                        <li><a href="case-studies.html" class="hover:text-white transition-colors">Case Studies</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-semibold mb-4">Resources</h4>
+                    <ul class="space-y-3 text-gray-400">
+                        <li><a href="blog.html" class="hover:text-white transition-colors">Blog</a></li>
+                        <li><a href="tools.html" class="hover:text-white transition-colors">Tools</a></li>
+                        <li><a href="seo-audit.html" class="hover:text-white transition-colors">Audit</a></li>
+                        <li><a href="dashboard.html" class="hover:text-white transition-colors">Dashboard</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="pt-8 border-t border-gray-800/50 flex flex-col md:flex-row justify-between items-center text-sm text-gray-400">
+                <p>&copy; 2026 E4G. All rights reserved.</p>
+                <div class="flex space-x-6 mt-4 md:mt-0">
+                    <a href="#" class="hover:text-white transition-colors">Privacy Policy</a>
+                    <a href="#" class="hover:text-white transition-colors">Terms of Service</a>
+                    <a href="#" class="hover:text-white transition-colors">Cookie Policy</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

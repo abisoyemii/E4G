@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Client Dashboard | E4G Growth</title>
+    <meta name="description" content="Preview the E4G Growth client dashboard UI, featuring performance metrics, keyword rankings, backlink authority, and campaign insights.">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="style.css">
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    colors: {
+                        'neon-blue': '#00D4FF',
+                        'neon-purple': '#B24BF3',
+                        'neon-pink': '#FF2E97',
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-gray-950 text-gray-100 font-sans antialiased">
+    <nav class="fixed w-full top-0 z-50 bg-gray-950/80 backdrop-blur-xl border-b border-gray-800/50">
+        <div class="max-w-7xl mx-auto px-6 py-4">
+            <div class="flex items-center justify-between">
+                <div class="flex items-center space-x-8">
+                    <a href="index.html" class="flex items-center gap-3">
+                        <img src="images/e4g.png" alt="E4G Growth logo" class="w-10 h-10 object-contain">
+                        <span class="text-2xl font-bold bg-gradient-to-r from-neon-blue to-neon-purple bg-clip-text text-transparent">E4G</span>
+                    </a>
+                    <div class="hidden md:flex items-center space-x-8 text-sm font-medium">
+                        <a href="index.html" class="text-gray-300 hover:text-white transition-colors">Home</a>
+                        <a href="services.html" class="text-gray-300 hover:text-white transition-colors">Services</a>
+                        <a href="case-studies.html" class="text-gray-300 hover:text-white transition-colors">Case Studies</a>
+                        <a href="pricing.html" class="text-gray-300 hover:text-white transition-colors">Pricing</a>
+                        <a href="tools.html" class="text-gray-300 hover:text-white transition-colors">Tools</a>
+                        <a href="blog.html" class="text-gray-300 hover:text-white transition-colors">Blog</a>
+                        <a href="contact.html" class="text-gray-300 hover:text-white transition-colors">Contact</a>
+                    </div>
+                </div>
+                <div class="flex items-center space-x-4">
+                    <a href="seo-audit.html" class="hidden md:inline-flex px-6 py-2.5 bg-gradient-to-r from-neon-blue to-neon-purple rounded-lg font-semibold hover:shadow-lg hover:shadow-neon-blue/50 transition-all">Free Audit</a>
+                    <button id="mobile-menu-btn" class="md:hidden text-gray-300">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+        <div id="mobile-menu" class="hidden md:hidden bg-gray-900/95 backdrop-blur-xl border-t border-gray-800">
+            <div class="px-6 py-4 space-y-3">
+                <a href="index.html" class="block text-gray-300 hover:text-white transition-colors">Home</a>
+                <a href="services.html" class="block text-gray-300 hover:text-white transition-colors">Services</a>
+                <a href="case-studies.html" class="block text-gray-300 hover:text-white transition-colors">Case Studies</a>
+                <a href="pricing.html" class="block text-gray-300 hover:text-white transition-colors">Pricing</a>
+                <a href="tools.html" class="block text-gray-300 hover:text-white transition-colors">Tools</a>
+                <a href="blog.html" class="block text-gray-300 hover:text-white transition-colors">Blog</a>
+                <a href="contact.html" class="block text-gray-300 hover:text-white transition-colors">Contact</a>
+                <a href="seo-audit.html" class="block text-gray-300 hover:text-white transition-colors">Free Audit</a>
+            </div>
+        </div>
+    </nav>
+
+    <main class="pt-28">
+        <section class="relative overflow-hidden py-24">
+            <div class="absolute inset-0 bg-gradient-to-br from-neon-pink/10 to-transparent opacity-80"></div>
+            <div class="max-w-7xl mx-auto px-6 relative">
+                <div class="grid gap-12 lg:grid-cols-[0.9fr_0.6fr] items-center">
+                    <div class="space-y-6">
+                        <p class="text-sm uppercase tracking-[0.3em] text-gray-500">Dashboard UI</p>
+                        <h1 class="text-4xl md:text-5xl font-bold tracking-tight">A modern client reporting dashboard for growth teams.</h1>
+                        <p class="text-lg text-gray-400 max-w-3xl">Monitor performance, keyword progress, backlink health, and campaign ROI in one polished reporting experience.</p>
+                        <div class="flex flex-col sm:flex-row gap-4">
+                            <a href="contact.html" class="btn-primary">Request a demo</a>
+                            <a href="seo-audit.html" class="btn-secondary">See the audit</a>
+                        </div>
+                    </div>
+                    <div class="glass-card rounded-3xl border border-gray-800/60 p-8 shadow-2xl">
+                        <div class="text-sm uppercase tracking-[0.3em] text-neon-blue mb-4">Live view</div>
+                        <div class="space-y-4">
+                            <div class="rounded-3xl bg-gray-950/70 p-5 border border-gray-800/60">
+                                <div class="text-gray-400 text-sm">Total traffic</div>
+                                <div class="text-4xl font-bold text-neon-blue mt-2">128.4K</div>
+                            </div>
+                            <div class="rounded-3xl bg-gray-950/70 p-5 border border-gray-800/60">
+                                <div class="text-gray-400 text-sm">Keyword wins</div>
+                                <div class="text-4xl font-bold text-neon-purple mt-2">42</div>
+                            </div>
+                            <div class="rounded-3xl bg-gray-950/70 p-5 border border-gray-800/60">
+                                <div class="text-gray-400 text-sm">Backlink health</div>
+                                <div class="text-4xl font-bold text-neon-pink mt-2">87%</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="py-24 section-sm bg-gray-950/70 border-t border-gray-800/50">
+            <div class="max-w-7xl mx-auto px-6">
+                <div class="grid gap-6 lg:grid-cols-3">
+                    <div class="glass-card rounded-3xl border border-gray-800/60 p-8 shadow-xl">
+                        <div class="flex items-center justify-between mb-4">
+                            <span class="text-sm uppercase tracking-[0.3em] text-gray-500">Traffic</span>
+                            <span class="text-sm text-gray-400">30d</span>
+                        </div>
+                        <div class="text-4xl font-bold text-neon-blue mb-4">+38%</div>
+                        <p class="text-gray-400">Organic visits are trending higher as keyword rankings improve.</p>
+                    </div>
+                    <div class="glass-card rounded-3xl border border-gray-800/60 p-8 shadow-xl">
+                        <div class="flex items-center justify-between mb-4">
+                            <span class="text-sm uppercase tracking-[0.3em] text-gray-500">Keywords</span>
+                            <span class="text-sm text-gray-400">Priority</span>
+                        </div>
+                        <div class="text-4xl font-bold text-neon-purple mb-4">16</div>
+                        <p class="text-gray-400">High-impact keywords currently ranking on page one.</p>
+                    </div>
+                    <div class="glass-card rounded-3xl border border-gray-800/60 p-8 shadow-xl">
+                        <div class="flex items-center justify-between mb-4">
+                            <span class="text-sm uppercase tracking-[0.3em] text-gray-500">Revenue</span>
+                            <span class="text-sm text-gray-400">Forecast</span>
+                        </div>
+                        <div class="text-4xl font-bold text-neon-pink mb-4">$82K</div>
+                        <p class="text-gray-400">Monthly revenue projection from current organic growth.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="py-24">
+            <div class="max-w-7xl mx-auto px-6">
+                <div class="grid gap-6 lg:grid-cols-[1.1fr_0.9fr]">
+                    <div class="glass-card rounded-3xl border border-gray-800/60 p-8 shadow-xl">
+                        <div class="flex items-center justify-between mb-6">
+                            <div>
+                                <p class="text-sm uppercase tracking-[0.3em] text-gray-500">Performance</p>
+                                <h2 class="text-3xl font-bold mt-2">Keyword ranking snapshot</h2>
+                            </div>
+                            <span class="tag tag-blue">Live</span>
+                        </div>
+                        <div class="space-y-5 text-gray-400">
+                            <div class="grid grid-cols-3 gap-4">
+                                <div class="rounded-3xl bg-gray-950/70 p-4">Top search terms</div>
+                                <div class="rounded-3xl bg-gray-950/70 p-4">Average position</div>
+                                <div class="rounded-3xl bg-gray-950/70 p-4">SERP share</div>
+                            </div>
+                            <div class="grid gap-3">
+                                <div class="flex justify-between text-sm text-gray-300"><span>Product strategy</span><span class="font-semibold text-white">#2</span></div>
+                                <div class="flex justify-between text-sm text-gray-300"><span>Growth marketing</span><span class="font-semibold text-white">#5</span></div>
+                                <div class="flex justify-between text-sm text-gray-300"><span>SEO tools</span><span class="font-semibold text-white">#3</span></div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="glass-card rounded-3xl border border-gray-800/60 p-8 shadow-xl">
+                        <div class="flex items-center justify-between mb-6">
+                            <div>
+                                <p class="text-sm uppercase tracking-[0.3em] text-gray-500">Backlink health</p>
+                                <h2 class="text-3xl font-bold mt-2">Authority growth</h2>
+                            </div>
+                            <span class="tag tag-pink">Strong</span>
+                        </div>
+                        <div class="space-y-4 text-gray-400">
+                            <div class="rounded-3xl bg-gray-950/70 p-5 border border-gray-800/60">
+                                <div class="flex justify-between text-sm text-gray-400"><span>Referring domains</span><span class="text-white font-semibold">47</span></div>
+                                <div class="progress-bar"><div class="progress-fill" data-width="75%"></div></div>
+                            </div>
+                            <div class="rounded-3xl bg-gray-950/70 p-5 border border-gray-800/60">
+                                <div class="flex justify-between text-sm text-gray-400"><span>Link quality</span><span class="text-white font-semibold">82%</span></div>
+                                <div class="progress-bar"><div class="progress-fill" data-width="82%"></div></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="border-t border-gray-800/50 py-16">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="grid grid-cols-1 md:grid-cols-5 gap-12 mb-12">
+                <div class="md:col-span-2">
+                    <a href="index.html" class="flex items-center gap-3 text-2xl font-bold mb-4 inline-flex">
+                        <img src="images/e4g.png" alt="E4G Growth logo" class="w-10 h-10 object-contain">
+                        <span class="bg-gradient-to-r from-neon-blue to-neon-purple bg-clip-text text-transparent">E4G</span>
+                    </a>
+                    <p class="text-gray-400 mb-6">Growth-focused performance marketing agency powered by AI.</p>
+                    <div class="flex space-x-4">
+                        <a href="#" class="w-10 h-10 bg-gray-800/50 rounded-lg flex items-center justify-center hover:bg-gray-700 transition-colors">...</a>
+                        <a href="#" class="w-10 h-10 bg-gray-800/50 rounded-lg flex items-center justify-center hover:bg-gray-700 transition-colors">...</a>
+                    </div>
+                </div>
+                <div>
+                    <h4 class="font-semibold mb-4">Services</h4>
+                    <ul class="space-y-3 text-gray-400">
+                        <li><a href="services.html" class="hover:text-white transition-colors">SEO</a></li>
+                        <li><a href="services.html" class="hover:text-white transition-colors">Paid Ads</a></li>
+                        <li><a href="services.html" class="hover:text-white transition-colors">Social Media</a></li>
+                        <li><a href="services.html" class="hover:text-white transition-colors">Web Design</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-semibold mb-4">Company</h4>
+                    <ul class="space-y-3 text-gray-400">
+                        <li><a href="about.html" class="hover:text-white transition-colors">About Us</a></li>
+                        <li><a href="contact.html" class="hover:text-white transition-colors">Contact</a></li>
+                        <li><a href="pricing.html" class="hover:text-white transition-colors">Pricing</a></li>
+                        <li><a href="case-studies.html" class="hover:text-white transition-colors">Case Studies</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-semibold mb-4">Resources</h4>
+                    <ul class="space-y-3 text-gray-400">
+                        <li><a href="blog.html" class="hover:text-white transition-colors">Blog</a></li>
+                        <li><a href="tools.html" class="hover:text-white transition-colors">Tools</a></li>
+                        <li><a href="seo-audit.html" class="hover:text-white transition-colors">Audit</a></li>
+                        <li><a href="dashboard.html" class="hover:text-white transition-colors">Dashboard</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="pt-8 border-t border-gray-800/50 flex flex-col md:flex-row justify-between items-center text-sm text-gray-400">
+                <p>&copy; 2026 E4G. All rights reserved.</p>
+                <div class="flex space-x-6 mt-4 md:mt-0">
+                    <a href="#" class="hover:text-white transition-colors">Privacy Policy</a>
+                    <a href="#" class="hover:text-white transition-colors">Terms of Service</a>
+                    <a href="#" class="hover:text-white transition-colors">Cookie Policy</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
